@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "texto": "6 volcanitas de 10",
+    "sku_esperado": "TAB-001",
+    "cantidad_esperada": 6,
+    "debe_revisar": false,
+    "tipo": "modismo_medida"
+  },
+  {
+    "id": 2,
+    "texto": "2 volcanitas verdes humedad",
+    "sku_esperado": "TAB-003",
+    "cantidad_esperada": 2,
+    "debe_revisar": false,
+    "tipo": "modismo_variante"
+  },
+  {
+    "id": 3,
+    "texto": "4 sacos cemento 25 kg",
+    "sku_esperado": "TAB-010",
+    "cantidad_esperada": 4,
+    "debe_revisar": false,
+    "tipo": "medida_exacta"
+  },
+  {
+    "id": 4,
+    "texto": "3 palos pino 2x4",
+    "sku_esperado": "TAB-019",
+    "cantidad_esperada": 3,
+    "debe_revisar": false,
+    "tipo": "modismo_medida"
+  },
+  {
+    "id": 5,
+    "texto": "2 cajas tornillos para volcanita",
+    "sku_esperado": "TAB-007",
+    "cantidad_esperada": 2,
+    "debe_revisar": false,
+    "tipo": "modismo"
+  },
+  {
+    "id": 6,
+    "texto": "1 galon latex blanco",
+    "sku_esperado": "TAB-025",
+    "cantidad_esperada": 1,
+    "debe_revisar": false,
+    "tipo": "directo"
+  },
+  {
+    "id": 7,
+    "texto": "2 huinchas aisladoras negras",
+    "sku_esperado": "TAB-035",
+    "cantidad_esperada": 2,
+    "debe_revisar": false,
+    "tipo": "modismo"
+  },
+  {
+    "id": 8,
+    "texto": "perfiles montante",
+    "sku_esperado": "TAB-004",
+    "cantidad_esperada": null,
+    "debe_revisar": true,
+    "tipo": "sin_cantidad_ambiguo"
+  },
+  {
+    "id": 9,
+    "texto": "5 planchas",
+    "sku_esperado": "TAB-001",
+    "cantidad_esperada": 5,
+    "debe_revisar": true,
+    "tipo": "ambiguo"
+  },
+  {
+    "id": 10,
+    "texto": "fierro 8",
+    "sku_esperado": "TAB-015",
+    "cantidad_esperada": null,
+    "debe_revisar": true,
+    "tipo": "sin_cantidad"
+  },
+  {
+    "id": 11,
+    "texto": "3 tubos pvc sanitario 110",
+    "sku_esperado": "GAS-003",
+    "cantidad_esperada": 3,
+    "debe_revisar": false,
+    "tipo": "medida_exacta"
+  },
+  {
+    "id": 12,
+    "texto": "4 codos pvc sanitario 90 110 mm",
+    "sku_esperado": "GAS-007",
+    "cantidad_esperada": 4,
+    "debe_revisar": false,
+    "tipo": "medida_exacta"
+  },
+  {
+    "id": 13,
+    "texto": "2 tarros vinilit 250 cc",
+    "sku_esperado": "GAS-010",
+    "cantidad_esperada": 2,
+    "debe_revisar": false,
+    "tipo": "marca_chilena"
+  },
+  {
+    "id": 14,
+    "texto": "3 cintas teflon",
+    "sku_esperado": "GAS-013",
+    "cantidad_esperada": 3,
+    "debe_revisar": false,
+    "tipo": "directo"
+  },
+  {
+    "id": 15,
+    "texto": "2 sacos adhesivo porcelanato",
+    "sku_esperado": "OBR-005",
+    "cantidad_esperada": 2,
+    "debe_revisar": false,
+    "tipo": "variante"
+  },
+  {
+    "id": 16,
+    "texto": "3 bolsas frague blanco",
+    "sku_esperado": "OBR-006",
+    "cantidad_esperada": 3,
+    "debe_revisar": false,
+    "tipo": "color"
+  },
+  {
+    "id": 17,
+    "texto": "2 planchas osb 15 mm",
+    "sku_esperado": "TAB-049",
+    "cantidad_esperada": 2,
+    "debe_revisar": false,
+    "tipo": "medida_exacta"
+  },
+  {
+    "id": 18,
+    "texto": "4 automaticos 16 A",
+    "sku_esperado": "ELE-012",
+    "cantidad_esperada": 4,
+    "debe_revisar": false,
+    "tipo": "medida_exacta"
+  },
+  {
+    "id": 19,
+    "texto": "1 galon esmalte sintetico negro",
+    "sku_esperado": "PIN-004",
+    "cantidad_esperada": 1,
+    "debe_revisar": false,
+    "tipo": "color_tipo"
+  },
+  {
+    "id": 20,
+    "texto": "2 siliconas baño antihongos",
+    "sku_esperado": "FIJ-034",
+    "cantidad_esperada": 2,
+    "debe_revisar": false,
+    "tipo": "variante"
+  },
+  {
+    "id": 21,
+    "texto": "brochas",
+    "sku_esperado": "PIN-010",
+    "cantidad_esperada": null,
+    "debe_revisar": true,
+    "tipo": "sin_cantidad_ambiguo"
+  },
+  {
+    "id": 22,
+    "texto": "llave jardin bronce",
+    "sku_esperado": "GAS-026",
+    "cantidad_esperada": null,
+    "debe_revisar": true,
+    "tipo": "sin_cantidad"
+  },
+  {
+    "id": 23,
+    "texto": "2 sacos cemento 42,5 kg",
+    "sku_esperado": "TAB-011",
+    "cantidad_esperada": 2,
+    "debe_revisar": false,
+    "tipo": "medida_exacta"
+  },
+  {
+    "id": 24,
+    "texto": "1 rollo cable electrico 2,5 mm 100 m",
+    "sku_esperado": "TAB-031",
+    "cantidad_esperada": 1,
+    "debe_revisar": false,
+    "tipo": "medida_exacta"
+  },
+  {
+    "id": 25,
+    "texto": "5 enchufes dobles embutidos",
+    "sku_esperado": "TAB-032",
+    "cantidad_esperada": 5,
+    "debe_revisar": false,
+    "tipo": "directo"
+  },
+  {
+    "id": 26,
+    "texto": "3 planchas terciado estructural 15 mm",
+    "sku_esperado": "TAB-046",
+    "cantidad_esperada": 3,
+    "debe_revisar": false,
+    "tipo": "medida_exacta"
+  },
+  {
+    "id": 27,
+    "texto": "2 kilos clavos 3 pulgadas",
+    "sku_esperado": "FIJ-006",
+    "cantidad_esperada": 2,
+    "debe_revisar": false,
+    "tipo": "medida_exacta"
+  },
+  {
+    "id": 28,
+    "texto": "1 tineta pasta de muro 15 kg",
+    "sku_esperado": "TAB-058",
+    "cantidad_esperada": 1,
+    "debe_revisar": false,
+    "tipo": "medida_exacta"
+  },
+  {
+    "id": 29,
+    "texto": "2 discos corte metal 4 1/2",
+    "sku_esperado": "TAB-038",
+    "cantidad_esperada": 2,
+    "debe_revisar": false,
+    "tipo": "medida_exacta"
+  },
+  {
+    "id": 30,
+    "texto": "1 casco seguridad blanco",
+    "sku_esperado": "HER-024",
+    "cantidad_esperada": 1,
+    "debe_revisar": false,
+    "tipo": "directo"
+  }
+]

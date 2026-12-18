@@ -1,0 +1,301 @@
+"sku","nombre","unidad","precio"
+"TAB-001","Plancha yeso-cartón ST 10 mm 1,2 x 2,4 m","plancha",6990
+"TAB-002","Plancha yeso-cartón ST 12,5 mm 1,2 x 2,4 m","plancha",8490
+"TAB-003","Plancha yeso-cartón RH 12,5 mm zona húmeda 1,2 x 2,4 m","plancha",11990
+"TAB-004","Perfil montante 60 x 38 mm 2,44 m","tira",2790
+"TAB-005","Perfil canal 61 x 20 mm 2,44 m","tira",2490
+"TAB-006","Perfil montante 90 x 38 mm 2,44 m","tira",3490
+"TAB-007","Tornillo yeso-cartón 6 x 25 mm caja 100 unidades","caja",3490
+"TAB-008","Cinta de papel para juntas 75 m","rollo",2990
+"TAB-009","Pasta de muro 5 kg","tineta",5990
+"TAB-010","Cemento 25 kg","saco",4990
+"TAB-011","Cemento 42,5 kg","saco",7990
+"TAB-012","Cal hidratada saco 25 kg","saco",5490
+"TAB-013","Arena fina saco 25 kg","saco",1990
+"TAB-014","Ladrillo fiscal","unidad",450
+"TAB-015","Fierro estriado 8 mm 6 m","barra",3990
+"TAB-016","Fierro estriado 10 mm 6 m","barra",5990
+"TAB-017","Alambre negro N° 18 kilo","kg",2490
+"TAB-018","Malla electrosoldada Acma C-92 2,6 x 5 m","plancha",38990
+"TAB-019","Pino cepillado 2 x 4 pulgadas 3,2 m","pieza",5490
+"TAB-020","Plancha OSB 9 mm 1,22 x 2,44 m","plancha",13990
+"TAB-021","Clavos 2 1/2 pulgadas kilo","kg",2290
+"TAB-022","Tornillo madera 8 x 2 caja 100 unidades","caja",3790
+"TAB-023","Perno coche 3/8 x 3 pulgadas","unidad",390
+"TAB-024","Tarugo plástico 8 mm bolsa 50 unidades","bolsa",1590
+"TAB-025","Látex interior blanco galón","galón",14990
+"TAB-026","Esmalte al agua blanco galón","galón",19990
+"TAB-027","Brocha 3 pulgadas","unidad",2490
+"TAB-028","Rodillo 23 cm con bandeja","unidad",4990
+"TAB-029","Thinner 1 L","litro",3290
+"TAB-030","Lija al agua grano 120","pliego",790
+"TAB-031","Cable eléctrico 2,5 mm rollo 100 m","rollo",42990
+"TAB-032","Enchufe doble embutido","unidad",3990
+"TAB-033","Interruptor simple embutido","unidad",2990
+"TAB-034","Caja plástica para embutir","unidad",1490
+"TAB-035","Cinta aisladora negra 20 m","rollo",990
+"TAB-036","Silicona neutra transparente cartucho","cartucho",2990
+"TAB-037","Guantes de trabajo par","par",1990
+"TAB-038","Disco de corte metal 4 1/2 pulgadas","unidad",1490
+"TAB-039","Huincha de medir 5 m","unidad",3990
+"TAB-040","Plancha zinc acanalada 0,35 x 3,66 m","plancha",9990
+"TAB-041","Lana de vidrio rollo 50 mm 1,2 x 18 m","rollo",17990
+"TAB-042","Plancha yeso-cartón RF 15 mm resistente al fuego 1,2 x 2,4 m","plancha",13490
+"TAB-043","Plancha fibrocemento 6 mm 1,2 x 2,4 m","plancha",12990
+"TAB-044","Plancha fibrocemento 8 mm 1,2 x 2,4 m","plancha",16490
+"TAB-045","Plancha terciado estructural 12 mm 1,22 x 2,44 m","plancha",21990
+"TAB-046","Plancha terciado estructural 15 mm 1,22 x 2,44 m","plancha",25990
+"TAB-047","Plancha terciado estructural 18 mm 1,22 x 2,44 m","plancha",30990
+"TAB-048","Plancha OSB 11,1 mm 1,22 x 2,44 m","plancha",15990
+"TAB-049","Plancha OSB 15 mm 1,22 x 2,44 m","plancha",20490
+"TAB-050","Plancha policarbonato alveolar 6 mm 2,1 x 2,9 m","plancha",34990
+"TAB-051","Plancha zinc 5V 0,35 x 3,66 m","plancha",10990
+"TAB-052","Caballete liso zinc 0,35 mm 2 m","tira",4490
+"TAB-053","Perfil canal 92 x 25 mm 2,44 m","tira",3190
+"TAB-054","Perfil omega 35 x 15 mm 3 m","tira",2690
+"TAB-055","Esquinero metálico perforado 2,44 m","tira",1890
+"TAB-056","Perfil ángulo perimetral 25 x 25 mm 3 m","tira",1990
+"TAB-057","Cinta fibra de vidrio autoadhesiva 45 m","rollo",3490
+"TAB-058","Pasta de muro 15 kg","tineta",14990
+"TAB-059","Pasta de muro 25 kg","tineta",21990
+"TAB-060","Yeso corriente saco 25 kg","saco",5490
+"TAB-061","Aislante poliestireno expandido 40 mm 50 x 100 cm","plancha",1890
+"TAB-062","Aislante poliestireno expandido 50 mm 50 x 100 cm","plancha",2290
+"TAB-063","Lana mineral rollo 50 mm 1,2 x 10 m","rollo",22990
+"TAB-064","Fieltro asfáltico 15 lb rollo 40 m2","rollo",21990
+"TAB-065","Membrana hidrófuga Tyvek rollo 1,5 x 30 m","rollo",45990
+"OBR-001","Mortero pega ladrillo saco 25 kg","saco",4290
+"OBR-002","Mortero estuco exterior saco 25 kg","saco",4590
+"OBR-003","Hormigón seco preparado saco 25 kg","saco",4490
+"OBR-004","Adhesivo cerámico en polvo 25 kg","saco",6990
+"OBR-005","Adhesivo porcelanato flexible 25 kg","saco",10990
+"OBR-006","Frague blanco 1 kg","bolsa",1990
+"OBR-007","Frague gris 1 kg","bolsa",1990
+"OBR-008","Arena gruesa saco 25 kg","saco",1990
+"OBR-009","Ripio saco 25 kg","saco",2190
+"OBR-010","Gravilla saco 25 kg","saco",2290
+"OBR-011","Bloque de hormigón 14 x 19 x 39 cm","unidad",1290
+"OBR-012","Ladrillo princesa 29 x 14 x 7 cm","unidad",690
+"OBR-013","Fierro estriado 6 mm 6 m","barra",2490
+"OBR-014","Fierro estriado 12 mm 6 m","barra",8490
+"OBR-015","Perfil acero cuadrado 20 x 20 x 1,5 mm 6 m","tira",6990
+"OBR-016","Perfil acero cuadrado 30 x 30 x 1,5 mm 6 m","tira",9990
+"OBR-017","Perfil acero cuadrado 40 x 40 x 2 mm 6 m","tira",15990
+"OBR-018","Perfil rectangular 40 x 20 x 1,5 mm 6 m","tira",10490
+"OBR-019","Perfil costanera C 80 x 40 x 15 x 2 mm 6 m","tira",22990
+"OBR-020","Alambre galvanizado N° 14 kilo","kg",3190
+"OBR-021","Sika 1 impermeabilizante líquido 1 L","litro",4490
+"OBR-022","Puente de adherencia látex hormigón 1 L","litro",6990
+"MAD-001","Pino bruto 1 x 4 pulgadas 3,2 m","pieza",2290
+"MAD-002","Pino bruto 2 x 3 pulgadas 3,2 m","pieza",3290
+"MAD-003","Pino bruto 2 x 4 pulgadas 3,2 m","pieza",4290
+"MAD-004","Pino cepillado 1 x 4 pulgadas 3,2 m","pieza",2990
+"MAD-005","Pino cepillado 2 x 3 pulgadas 3,2 m","pieza",4190
+"MAD-006","Pino cepillado 2 x 6 pulgadas 3,2 m","pieza",8490
+"MAD-007","Pino impregnado IPV 2 x 4 pulgadas 3,2 m","pieza",6290
+"MAD-008","Pino impregnado IPV 4 x 4 pulgadas 3,2 m","pieza",12990
+"MAD-009","Tinglado pino cepillado 1 x 5 pulgadas 3,2 m","pieza",4490
+"MAD-010","Guardapolvo MDF blanco 70 mm 2,44 m","tira",3290
+"MAD-011","Junquillo pino cuarto rodón 20 mm 2,44 m","tira",1490
+"MAD-012","Cola fría carpintero 1 kg","botella",4990
+"FIJ-001","Tornillo yeso-cartón 6 x 1 5/8 caja 100 unidades","caja",3990
+"FIJ-002","Tornillo punta broca frammer 7 x 7/16 caja 100 unidades","caja",3290
+"FIJ-003","Tornillo techo con golilla neopreno 12 x 2 bolsa 50 unidades","bolsa",4490
+"FIJ-004","Tornillo madera 8 x 1 1/2 caja 100 unidades","caja",3190
+"FIJ-005","Tornillo madera 10 x 3 caja 100 unidades","caja",5490
+"FIJ-006","Clavos corrientes 3 pulgadas kilo","kg",2290
+"FIJ-007","Clavos corrientes 4 pulgadas kilo","kg",2390
+"FIJ-008","Clavos de techo con goma 2 1/2 pulgadas kilo","kg",3990
+"FIJ-009","Tarugo plástico 6 mm bolsa 50 unidades","bolsa",1290
+"FIJ-010","Tarugo paloma para yeso-cartón bolsa 25 unidades","bolsa",2990
+"FIJ-011","Perno anclaje expansión 3/8 x 3 pulgadas","unidad",790
+"FIJ-012","Escuadra metálica reforzada 3 pulgadas","unidad",990
+"FIJ-013","Bisagra pomel 3 x 3 pulgadas par","par",2490
+"FIJ-014","Cerradura pomo dormitorio acero inoxidable","unidad",9990
+"FIJ-015","Espuma de poliuretano expansiva 500 ml","lata",5490
+"FIJ-016","Adhesivo de montaje cartucho 300 ml","cartucho",4490
+"FIJ-017","Sellador acrílico pintable blanco cartucho","cartucho",2490
+"PIN-001","Látex interior blanco tineta 4 galones","tineta",49990
+"PIN-002","Látex exterior blanco galón","galón",17990
+"PIN-003","Esmalte al agua blanco tineta 4 galones","tineta",69990
+"PIN-004","Esmalte sintético negro galón","galón",21990
+"PIN-005","Anticorrosivo gris galón","galón",18990
+"PIN-006","Barniz marino brillante galón","galón",22990
+"PIN-007","Impregnante madera roble galón","galón",23990
+"PIN-008","Sellador acrílico de muros galón","galón",14990
+"PIN-009","Aguarrás mineral 1 L","litro",2990
+"PIN-010","Brocha 2 pulgadas","unidad",1890
+"PIN-011","Brocha 4 pulgadas","unidad",3290
+"PIN-012","Rodillo chiporro 18 cm","unidad",3990
+"PIN-013","Cinta de enmascarar masking tape 24 mm 40 m","rollo",1790
+"PIN-014","Lija para madera grano 80","pliego",690
+"PIN-015","Lija para muro grano 180","pliego",790
+"PIN-016","Plástico cubrepiso protector 4 x 5 m","unidad",2490
+"ELE-001","Cable eléctrico 1,5 mm rollo 100 m","rollo",27990
+"ELE-002","Cable eléctrico 4 mm rollo 100 m","rollo",64990
+"ELE-003","Cordón paralelo 2 x 1,5 mm metro","metro",690
+"ELE-004","Tubo conduit PVC eléctrico 20 mm 3 m","tira",1290
+"ELE-005","Tubo conduit PVC eléctrico 25 mm 3 m","tira",1790
+"ELE-006","Curva conduit PVC 20 mm","unidad",490
+"ELE-007","Abrazadera conduit 20 mm bolsa 10 unidades","bolsa",1290
+"ELE-008","Interruptor doble embutido","unidad",3690
+"ELE-009","Enchufe triple embutido","unidad",4990
+"ELE-010","Caja de derivación sobrepuesta 100 x 100 mm","unidad",2490
+"ELE-011","Automático disyuntor 10 A curva C","unidad",4490
+"ELE-012","Automático disyuntor 16 A curva C","unidad",4490
+"ELE-013","Diferencial 2 x 25 A 30 mA","unidad",15990
+"ELE-014","Tablero eléctrico sobrepuesto 8 módulos","unidad",11990
+"ELE-015","Ampolleta LED 12 W luz fría E27","unidad",1790
+"ELE-016","Foco panel LED embutido 18 W luz neutra","unidad",5990
+"GAS-001","Tubo PVC sanitario 40 mm 3 m","tira",3290
+"GAS-002","Tubo PVC sanitario 50 mm 3 m","tira",4190
+"GAS-003","Tubo PVC sanitario 110 mm 3 m","tira",10990
+"GAS-004","Tubo PVC hidráulico presión 20 mm 6 m","tira",3990
+"GAS-005","Tubo PVC hidráulico presión 25 mm 6 m","tira",5490
+"GAS-006","Tubo PPR agua caliente 20 mm 4 m","tira",4990
+"GAS-007","Codo PVC sanitario 90° 110 mm","unidad",1690
+"GAS-008","Codo PVC hidráulico 90° 20 mm","unidad",450
+"GAS-009","Tee PVC hidráulico 20 mm","unidad",590
+"GAS-010","Adhesivo PVC vinilit 250 cc","tarro",4490
+"GAS-011","Llave de paso bola PVC 20 mm","unidad",2990
+"GAS-012","Flexible agua 1/2 x 1/2 pulgada 40 cm","unidad",2490
+"GAS-013","Cinta teflón 12 mm 10 m","rollo",590
+"GAS-014","Sifón botella PVC lavamanos 1 1/4","unidad",3490
+"HER-001","Disco de corte hormigón diamantado 4 1/2 pulgadas","unidad",3490
+"HER-002","Disco desbaste metal 4 1/2 pulgadas","unidad",1990
+"HER-003","Broca concreto SDS Plus 8 x 160 mm","unidad",2790
+"HER-004","Espátula acero inoxidable 4 pulgadas","unidad",2490
+"HER-005","Llana dentada 8 mm para cerámico","unidad",4490
+"HER-006","Nivel de burbuja aluminio 60 cm","unidad",7990
+"HER-007","Cuchillo cartonero metálico 18 mm","unidad",2290
+"HER-008","Lentes de seguridad transparente","unidad",1990
+"HER-009","Mascarilla descartable polvo KN95 caja 10 unidades","caja",3990
+"TAB-066","Plancha yeso-cartón ST 8 mm 1,2 x 2,4 m","plancha",6290
+"TAB-067","Plancha OSB 18 mm 1,22 x 2,44 m","plancha",24990
+"TAB-068","Plancha terciado ranurado 9 mm 1,22 x 2,44 m","plancha",22990
+"TAB-069","Plancha terciado mueblista 15 mm 1,22 x 2,44 m","plancha",32990
+"TAB-070","Plancha zinc acanalada 0,35 x 2,5 m","plancha",7490
+"TAB-071","Canaleta PVC agua lluvia media caña 3 m","tira",6990
+"TAB-072","Bajada PVC agua lluvia 75 mm 3 m","tira",5990
+"TAB-073","Gancho soporte canaleta PVC","unidad",990
+"TAB-074","Fieltro asfáltico 10 lb rollo 40 m2","rollo",17990
+"TAB-075","Aislante lana de vidrio rollo 80 mm 1,2 x 12 m","rollo",24990
+"OBR-023","Cemento blanco bolsa 5 kg","bolsa",4490
+"OBR-024","Cemento fraguado rápido bolsa 5 kg","bolsa",5990
+"OBR-025","Mortero autonivelante de pisos saco 25 kg","saco",15990
+"OBR-026","Adhesivo cerámico en polvo bolsa 5 kg","bolsa",2790
+"OBR-027","Frague beige 1 kg","bolsa",1990
+"OBR-028","Separadores para cerámica 3 mm bolsa 100 unidades","bolsa",1490
+"OBR-029","Malla hexagonal gallinero 1,5 m rollo 25 m","rollo",39990
+"OBR-030","Malla bizcocho galvanizada 1,5 m rollo 25 m","rollo",54990
+"OBR-031","Fierro liso 6 mm 6 m","barra",2290
+"OBR-032","Fierro estriado 16 mm 6 m","barra",14990
+"OBR-033","Perfil ángulo acero 25 x 25 x 2 mm 6 m","tira",7990
+"OBR-034","Perfil acero cuadrado 50 x 50 x 2 mm 6 m","tira",19990
+"OBR-035","Tubo acero redondo 1 1/2 pulgada 6 m","tira",13990
+"OBR-036","Desmoldante para hormigón 1 L","litro",5490
+"OBR-037","Acelerante de fraguado hormigón 1 L","litro",4990
+"OBR-038","Teja asfáltica negra paquete 3 m2","paquete",29990
+"MAD-013","Pino bruto 1 x 2 pulgadas 3,2 m","pieza",1290
+"MAD-014","Pino bruto 1 x 6 pulgadas 3,2 m","pieza",3690
+"MAD-015","Pino bruto 1 x 8 pulgadas 3,2 m","pieza",4990
+"MAD-016","Pino cepillado 1 x 2 pulgadas 3,2 m","pieza",1790
+"MAD-017","Pino cepillado 1 x 6 pulgadas 3,2 m","pieza",4590
+"MAD-018","Pino cepillado 1 x 8 pulgadas 3,2 m","pieza",5990
+"MAD-019","Pino cepillado 2 x 2 pulgadas 3,2 m","pieza",3190
+"MAD-020","Pino impregnado IPV 1 x 4 pulgadas 3,2 m","pieza",3490
+"MAD-021","Pino impregnado IPV 2 x 6 pulgadas 3,2 m","pieza",9490
+"MAD-022","Moldura media caña pino 20 mm 2,44 m","tira",1390
+"MAD-023","Cornisa poliestireno lisa 50 mm 2 m","tira",1990
+"MAD-024","Pilastra tapajunta MDF blanco 70 mm 2,44 m","tira",2890
+"MAD-025","Puerta placa interior HDF 70 x 200 cm","unidad",32990
+"MAD-026","Marco puerta pino finger 70 cm","juego",16990
+"MAD-027","Plancha MDF trupan 9 mm 1,52 x 2,44 m","plancha",17990
+"MAD-028","Plancha melamina blanca 15 mm 1,83 x 2,5 m","plancha",31990
+"FIJ-018","Tornillo yeso-cartón 6 x 1 1/4 caja 100 unidades","caja",3690
+"FIJ-019","Tornillo punta broca 8 x 1/2 caja 100 unidades","caja",2990
+"FIJ-020","Tornillo madera 6 x 1 caja 100 unidades","caja",2290
+"FIJ-021","Tornillo madera 8 x 2 1/2 caja 100 unidades","caja",4490
+"FIJ-022","Tornillo autoperforante techo 12 x 1 1/2 bolsa 50 unidades","bolsa",3990
+"FIJ-023","Clavos corrientes 2 pulgadas kilo","kg",2390
+"FIJ-024","Clavos corrientes 5 pulgadas kilo","kg",2590
+"FIJ-025","Clavo acero concreto 2 1/2 pulgadas caja 50 unidades","caja",2990
+"FIJ-026","Tarugo plástico 10 mm bolsa 50 unidades","bolsa",1990
+"FIJ-027","Perno hexagonal acero 1/4 x 2 pulgadas","unidad",290
+"FIJ-028","Tuerca hexagonal 1/4 pulgada bolsa 20 unidades","bolsa",990
+"FIJ-029","Golilla plana 1/4 pulgada bolsa 20 unidades","bolsa",890
+"FIJ-030","Remache pop aluminio 4 x 12 mm caja 100 unidades","caja",2490
+"FIJ-031","Bisagra libro acero 3 pulgadas par","par",1790
+"FIJ-032","Cerrojo seguridad llave mariposa bronce","unidad",12990
+"FIJ-033","Candado bronce 40 mm con 3 llaves","unidad",5990
+"FIJ-034","Silicona acética antihongos blanca baño cartucho","cartucho",3290
+"FIJ-035","Silicona alta temperatura roja tubo 85 g","unidad",3990
+"FIJ-036","Pegamento contacto neopreno 120 cc","unidad",2990
+"PIN-017","Látex interior blanco 1/4 galón","unidad",5490
+"PIN-018","Látex exterior blanco tineta 4 galones","tineta",59990
+"PIN-019","Esmalte al agua gris claro galón","galón",20990
+"PIN-020","Esmalte sintético blanco galón","galón",21990
+"PIN-021","Esmalte sintético rojo óxido galón","galón",21990
+"PIN-022","Anticorrosivo negro galón","galón",18990
+"PIN-023","Óleo opaco blanco galón","galón",22990
+"PIN-024","Pasta retape madera natural 500 g","tarro",3990
+"PIN-025","Removedor de pintura gel 1 L","litro",7490
+"PIN-026","Brocha 1 pulgada","unidad",1190
+"PIN-027","Brocha 1 1/2 pulgadas","unidad",1490
+"PIN-028","Rodillo espuma 10 cm con mango","unidad",1990
+"PIN-029","Extensor telescópico para rodillo 2 m","unidad",6990
+"PIN-030","Cinta de enmascarar masking tape 48 mm 40 m","rollo",2790
+"PIN-031","Lija al agua grano 240","pliego",790
+"PIN-032","Lija al agua grano 400","pliego",890
+"ELE-017","Cable eléctrico 1,5 mm metro","metro",390
+"ELE-018","Cable eléctrico 2,5 mm metro","metro",550
+"ELE-019","Cable eléctrico 4 mm metro","metro",890
+"ELE-020","Cordón vulcanizado 3 x 1,5 mm metro","metro",1490
+"ELE-021","Tubo conduit PVC eléctrico 16 mm 3 m","tira",990
+"ELE-022","Copla conduit PVC eléctrico 20 mm","unidad",350
+"ELE-023","Caja de derivación estanca IP65 100 x 100 mm","unidad",3490
+"ELE-024","Enchufe simple embutido","unidad",2790
+"ELE-025","Enchufe triple sobrepuesto","unidad",4490
+"ELE-026","Enchufe macho volante 10 A","unidad",1290
+"ELE-027","Enchufe hembra volante 10 A","unidad",1490
+"ELE-028","Alargador zapatilla 4 tomas 3 m","unidad",6990
+"ELE-029","Interruptor conmutador 9/24 embutido","unidad",3490
+"ELE-030","Interruptor triple embutido","unidad",4290
+"ELE-031","Automático disyuntor 20 A curva C","unidad",4690
+"ELE-032","Automático disyuntor 25 A curva C","unidad",4990
+"ELE-033","Soquete loza E27 recto","unidad",1290
+"ELE-034","Tubo LED 18 W 120 cm luz fría","unidad",3490
+"GAS-015","Tubo PVC sanitario 75 mm 3 m","tira",6490
+"GAS-016","Tubo PVC hidráulico presión 32 mm 6 m","tira",7490
+"GAS-017","Tubo PPR agua caliente 25 mm 4 m","tira",6990
+"GAS-018","Tubo cobre tipo L 1/2 pulgada 3 m","tira",15990
+"GAS-019","Codo PVC sanitario 90° 40 mm","unidad",590
+"GAS-020","Codo PVC sanitario 90° 50 mm","unidad",790
+"GAS-021","Codo PVC sanitario 45° 110 mm","unidad",1790
+"GAS-022","Tee PVC sanitario 110 mm","unidad",2490
+"GAS-023","Copla PVC sanitario 110 mm","unidad",1490
+"GAS-024","Copla PVC hidráulico 20 mm","unidad",390
+"GAS-025","Terminal hilo exterior PVC hidráulico 20 mm","unidad",490
+"GAS-026","Llave de jardín bronce 1/2 pulgada","unidad",5990
+"GAS-027","Llave angular cromada 1/2 x 1/2 pulgada","unidad",3990
+"GAS-028","Válvula de retención bronce 1/2 pulgada","unidad",6490
+"GAS-029","Flexible WC 1/2 x 7/8 pulgada 35 cm","unidad",2790
+"GAS-030","Anillo de cera sello WC","unidad",2490
+"GAS-031","Soldadura estaño plomería 50% rollo 250 g","rollo",12990
+"GAS-032","Pasta fundente para soldar cobre 100 g","tarro",2990
+"HER-010","Disco de corte metal 7 pulgadas","unidad",2490
+"HER-011","Disco flap lija grano 80 4 1/2 pulgadas","unidad",1990
+"HER-012","Broca metal HSS 6 mm","unidad",1290
+"HER-013","Broca metal HSS 8 mm","unidad",1790
+"HER-014","Broca madera paleta 20 mm","unidad",2290
+"HER-015","Hoja sierra arco metal 24 dientes","unidad",1490
+"HER-016","Martillo carpintero mango fibra 16 oz","unidad",7990
+"HER-017","Alicate universal aislado 8 pulgadas","unidad",6990
+"HER-018","Destornillador cruz PH2 punta imantada","unidad",2990
+"HER-019","Llave francesa ajustable 10 pulgadas","unidad",8990
+"HER-020","Pistola calafatera esqueleto para silicona","unidad",3990
+"HER-021","Plana albañil punta redonda 7 pulgadas","unidad",4990
+"HER-022","Platacho plástico con esponja","unidad",4490
+"HER-023","Escuadra carpintero acero 30 cm","unidad",4990
+"HER-024","Casco de seguridad blanco con arnés","unidad",5990
+"HER-025","Tapón auditivo reutilizable con cordón","par",990

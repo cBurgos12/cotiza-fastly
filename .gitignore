@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Datos locales y secretos
+.env
+cotiza.db
+uploads/
+*.log
+pruebas/resultados_evaluacion.json
+
+# SO / IDE
+.DS_Store
+Thumbs.db
+.vscode/
